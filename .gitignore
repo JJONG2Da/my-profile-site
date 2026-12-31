@@ -1,0 +1,17 @@
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터 임시 파일
+*.swp
+*~
+
+# 로그, 환경 변수(비밀 값)
+*.log
+.env
+.env.*
+
+# Claude Code 개인 설정과 작업 계획 (공유 설정인 settings.json, output-styles는 추적)
+.claude/settings.local.json
+.claude/plans/

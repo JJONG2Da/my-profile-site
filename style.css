@@ -1,0 +1,20 @@
+/* 히어로 배경: 은은한 오렌지 빛 */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgb(247 147 26 / 0.18), transparent 55%);
+  pointer-events: none;
+}
+
+/* 스크롤 등장 (.js는 script.js가 붙이므로 JS가 없으면 내용이 그대로 보임) */
+.js .reveal {
+  opacity: 0;
+  translate: 0 24px;
+  transition: opacity 0.7s ease, translate 0.7s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
